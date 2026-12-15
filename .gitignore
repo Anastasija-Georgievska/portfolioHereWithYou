@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Local editor settings
+.idea/
+.vscode/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
