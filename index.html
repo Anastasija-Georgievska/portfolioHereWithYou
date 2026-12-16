@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HereWithYou, an iOS app for older adults and their caregivers, designed and built by Anastasija Georgievska. 2026 Swift Student Challenge Winner.">
+  <title>HereWithYou · Anastasija Georgievska</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="signature" href="#top">Anastasija Georgievska</a>
+    <nav aria-label="On this page">
+      <a href="#story">Story</a>
+      <a href="#experience">Experience</a>
+      <a href="#engineering">Engineering</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="story wrap" id="story" aria-labelledby="title">
+      <div class="story-copy">
+        <h1 id="title">HereWithYou</h1>
+        <p class="dedication">I built this app for my grandmother.</p>
+        <p>I moved abroad for university. When I started learning to build apps in my second year, I kept thinking about how I could help her from so far away.</p>
+        <p>My grandmother has Parkinson’s. I can tell when she’s missed a dose of her medication. I’ve also seen how hard it is for her to tap a small button when her hands tremble.</p>
+        <p>That’s why I split the app into two parts. A caregiver sets up the schedule and adjusts the controls. My grandmother can see which medication is due and mark it as taken with one tap.</p>
+        <a class="award" href="#recognition">Apple Swift Student Challenge 2026 · Winner</a>
+      </div>
+      <div class="story-media">
+        <video controls playsinline preload="none" poster="assets/home.jpg" aria-label="HereWithYou onboarding, from one heart to the caregiver and loved one together">
+          <source src="assets/onboarding.mp4" type="video/mp4">
+        </video>
+        <p class="caption">The opening sequence · 16 seconds</p>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="wrap experience-inner">
+        <div class="experience-copy">
+          <h2 id="experience-title">An evening with Buddy</h2>
+          <p>Buddy draws on the activities, reminders, and comforts the caregiver sets up. In this evening check-in, it suggests looking through old photo albums.</p>
+          <p>Maria chooses “Not tonight.” Buddy accepts her answer and moves on. I wanted her to feel welcome to say no.</p>
+        </div>
+        <div class="experience-media">
+          <video controls playsinline preload="none" poster="assets/hero.jpg" aria-label="Evening walkthrough showing medication acknowledgement and Buddy’s check-in">
+            <source src="assets/evening.mp4" type="video/mp4">
+          </video>
+          <p class="caption"><span>Senior Mode</span> Evening walkthrough</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="engineering wrap" id="engineering" aria-labelledby="engineering-title">
+      <div class="engineering-intro">
+        <p class="label"><span></span> Behind the experience</p>
+        <h2 id="engineering-title">Designing for tremor</h2>
+        <p>Helping my family with their phones from abroad taught me how stressful a crowded screen can feel. I built Senior Mode in SwiftUI around one clear next step. Caregiver preferences are saved on the device and shape what the older adult sees.</p>
+      </div>
+      <div class="engineering-body">
+        <div class="type-demo">
+          <p class="demo-label">Try the text-size preview</p>
+          <p class="preview-text" id="demo-preview">Good evening.</p>
+          <label for="text-size">Text size <output id="text-value" for="text-size">100%</output></label>
+          <input id="text-size" type="range" min="100" max="160" step="10" value="100" aria-describedby="demo-note">
+          <p id="demo-note">A web version of the caregiver’s live preview.</p>
+        </div>
+        <dl class="decisions">
+          <div><dt>Give important actions time</dt><dd>Tapping Support offers larger targets and an optional confirmation step. Emergency can require an adjustable hold with visible progress.</dd></div>
+          <div><dt>Make Buddy sound familiar</dt><dd>Buddy’s prompts draw on saved activities, notes, and comforts. The conversation changes with the time of day and the person’s choices.</dd></div>
+          <div><dt>Let the day feel different</dt><dd>Morning, afternoon, and evening have their own greetings and palettes. Reduced motion softens selected transitions and removes Buddy’s pulsing scale.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="recognition" id="recognition" aria-labelledby="recognition-title">
+      <div class="wrap recognition-inner">
+        <div>
+          <h2 id="recognition-title">Swift Student Challenge Winner, 2026</h2>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Designed and built by Anastasija Georgievska</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
